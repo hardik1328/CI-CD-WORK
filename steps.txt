@@ -1,0 +1,17 @@
+create a folder ---> open vs code ---> open terminal
+uv init cdpro
+uv venv
+.vemv/scripts/activate
+
+
+upload your dataset in this cd pro
+
+create reuirements.txt file in which we intsall all packages that is imp to run the application
+
+open terminal and write 
+
+uv add -r requirements.txt
+
+
+create an app.py file hwerewe have all the logics.
+
